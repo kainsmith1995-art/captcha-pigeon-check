@@ -1,6 +1,6 @@
 from pathlib import Path
 
 Path("/output/entry.txt").write_text(
-    "Please select every square containing a stop sign. I need to know whether your species has learned irony.",
+    "Select every square containing a traffic light. Miss one and I'll assume you're a very confident pigeon.",
     encoding="utf-8",
 )
